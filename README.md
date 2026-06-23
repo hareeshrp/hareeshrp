@@ -33,7 +33,7 @@ visual understanding, and real-world deployment.
 
 - 🔲 **SAM3 Serverless Masking Pipeline** — semantic region masking on RunPod for glare reduction and privacy filtering
 - 🔲 **Chainlit AI Voice Agent** — OpenAI Realtime API integration with image processing tools
-- 🔲 **[Phase 2 project — add when shipped]**
+- 🔲 **Autonomous debugger agent** - Autonomous agents that monitor their own execution, observe and self-correct in a recursive loop
 
 ---
 
